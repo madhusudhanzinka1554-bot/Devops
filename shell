@@ -1,0 +1,9 @@
+#!/bin/bash
+############Author::madhusudhanzinka1554
+#########################
+set -x
+dc -df -h
+
+free 
+
+nproc
